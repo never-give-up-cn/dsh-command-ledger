@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Command ledger",
+    "description": "Records every shell command run in every DSH conversation, grouped by conversation and saved in real time. Open it from the left sidebar to search, review, and copy the history."
+  }
+}

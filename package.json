@@ -1,0 +1,58 @@
+{
+  "name": "@local/dsh-command-ledger",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Records every shell command run in every DSH conversation, grouped by conversation and saved in real time.",
+  "license": "MIT",
+  "author": "never-give-up-cn",
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "dsh-bundle",
+    "command-history",
+    "shell",
+    "ledger"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/never-give-up-cn/dsh-command-ledger.git"
+  },
+  "bugs": {
+    "url": "https://github.com/never-give-up-cn/dsh-command-ledger/issues"
+  },
+  "homepage": "https://github.com/never-give-up-cn/dsh-command-ledger#readme",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    },
+    "manifestVersion": 1
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  }
+}

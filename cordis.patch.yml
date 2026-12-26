@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-command-ledger
+      name: '@local/dsh-command-ledger'
